@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gorakhpur Packers & Movers</title>
+<style>
+body {font-family: Arial; margin:0;}
+header {background:#0b3d91; color:white; padding:15px; text-align:center;}
+.hero {text-align:center; padding:20px;}
+.hero img {width:100%; max-width:500px;}
+.section {padding:20px;}
+.services li {margin:10px 0;}
+.contact {background:#f4f4f4; padding:20px;}
+.btn {background:orange; color:white; padding:10px 20px; text-decoration:none; display:inline-block; margin-top:10px;}
+footer {background:#0b3d91; color:white; text-align:center; padding:10px;}
+</style>
+</head>
+<body><header>
+<h1>Gorakhpur Packers & Movers</h1>
+<p>Safe. Reliable. On Time.</p>
+<a href="tel:9118841111" class="btn">Call Now</a>
+</header><div class="hero">
+<img src="poster.jpg" alt="Poster">
+<h2>Aapka Saamaan, Hamari Jimmedari</h2>
+</div><div class="section">
+<h2>Our Services</h2>
+<ul class="services">
+<li>House Shifting</li>
+<li>Office Relocation</li>
+<li>Car & Bike Transport</li>
+<li>Loading & Unloading</li>
+<li>Packing & Unpacking</li>
+<li>Storage Services</li>
+</ul>
+</div><div class="section">
+<h2>Why Choose Us</h2>
+<ul>
+<li>Safe & Secure Delivery</li>
+<li>Affordable Rates</li>
+<li>On-Time Service</li>
+<li>Experienced Staff</li>
+</ul>
+</div><div class="contact">
+<h2>Contact Us</h2>
+<p><b>Mobile:</b> 9118841111</p>
+<p><b>Address:</b> Rustampur, Mahewa Mandi Road, Gorakhpur</p>
+<a href="https://wa.me/919118841111" class="btn">WhatsApp Now</a>
+</div><footer>
+<p>We Move Your World With Care</p>
+</footer></body>
+</html>
